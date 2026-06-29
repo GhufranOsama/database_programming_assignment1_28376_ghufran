@@ -1,0 +1,73 @@
+Database Programming Assignment I
+
+/Student Information
+Name:
+Ghufran osama AMin
+**Student ID:
+28376/2025 
+Course:
+ DPR400210 - Database Programming  
+Assignment
+ CTEs and SQL Window Functions Project  
+
+/Business Problem
+This project represents an E-Commerce Sales Management System. The system helps track customers, product categories, products, orders, and order items. It also supports sales analysis using Common Table Expressions and SQL Window Functions.
+
+/ Database Schem
+The database contains five related tables:
+
+1. customers - stores customer details.
+2. categories - stores product categories and parent categories.
+3. products - stores product information and prices.
+4. orders - stores customer orders.
+5. order_items - stores products purchased in each order.
+
+/ ER Diagram
+The ER diagram is included in the `ERD` folder as `ecommerce_er_diagram.png`.
+
+/ CTE Implementations
+The project includes the following CTE examples:
+
+1. Simple CTE
+2. Multiple CTEs
+3. Recursive CTE
+4. CTE with Aggregation
+5. CTE combined with JOIN operations
+
+----- Window Function Implementations
+
+ Ranking functions
+- ROW_NUMBER()
+- RANK()
+- DENSE_RANK()
+- PERCENT_RANK()
+
+ Aggregate Window Functions
+- SUM() OVER()
+- AVG() OVER()
+- MIN() OVER()
+- MAX() OVER()
+ Navigation Functions
+- LAG()
+- LEAD()
+
+ Distribution Functions
+- NTILE()
+- CUME_DIST()
+
+ Analysis and Findings
+ Descriptive Analysis
+The databasse shows customer orders, purchased products, quantities, and total sales. The highest sales came from customers who purchased expensive products such as laptops and smartphones.
+
+ Diagnostic Analysis
+The main reason for high order values is the sale of high-price electronics, especially laptops and smartphones. Customers who purchased these products contributed more to total revenue than customers who purchased accessories only.
+
+ Prescriptive Analysi
+The business should focus on promoting high-value products such as laptops and smartphones. It should also encourage customers to add accessories to their orders and provide special offers to top customers.
+
+ References
+- Oracle SQL Documentation
+- the interenet
+
+ Academic Integrity Statement
+I confirm that this assignment is my own original work on my own laptop using my own thoughts and was prepared for academic purposes only. AKA not for sale.
